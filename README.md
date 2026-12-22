@@ -42,9 +42,11 @@ python -m booml.evaluate task=dog-run exp_name=booml checkpoint=/path/to/final.p
 ## Citation
 
 ```bibtex
-@inproceedings{zhanglangevin,
-  title={Langevin Rollout Optimization for Modelic Reinforcement Learning},
-  author={Zhang, Tianyi and Wang, Likun and Zhan, Guojian and Zhang, Feihong and Guan, Yang and Lyu, Yao and Li, Shengbo Eben},
-  booktitle={Forty-third International Conference on Machine Learning}
+@inproceedings{zhang2026langevin,
+title={Langevin Rollout Optimization for Modelic Reinforcement Learning},
+author={Tianyi Zhang and Likun Wang and Guojian Zhan and Feihong Zhang and Yang Guan and Yao Lyu and Shengbo Eben Li},
+booktitle={Forty-third International Conference on Machine Learning},
+year={2026},
+url={https://openreview.net/forum?id=nxDpyvFLrh}
 }
 ```
